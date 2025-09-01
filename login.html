@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>firebase-login page</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/font.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+    <script type="module" src="js/login.js" defer></script>
+  </head>
+  <body class="bg-gray-50 flex items-center justify-center h-screen">
+    <div class="bg-white shadow-lg rounded-lg sm:w-96 w-11/12 p-6">
+      <h2 class="text-3xl font-bold text-gray-800 text-center mb-6">LOG IN</h2>
+      <div class="space-y-4">
+        <button
+          id="google-login-btn"
+          class="w-full flex items-center justify-center bg-red-500 text-white py-2 shadow-md rounded-lg hover:bg-red-600"
+        >
+          <i class="fa-brands fa-google mr-3"></i>
+          Sign in with Google
+        </button>
+        <button
+          id="github-login-btn"
+          class="w-full flex items-center justify-center bg-gray-800 text-white py-2 shadow-md rounded-lg hover:bg-black"
+        >
+          <i class="fa-brands fa-github mr-3"></i>
+          Sign in with GitHub
+        </button>
+      </div>
+
+      <div class="relative my-6">
+        <div class="absolute inset-0 flex items-center">
+          <div class="w-full border-t border-gray-300"></div>
+        </div>
+        <div class="relative flex justify-center text-sm">
+          <span class="px-3 bg-white text-gray-500">or</span>
+        </div>
+      </div>
+
+      <form id="login-form" class="space-y-4">
+        <div>
+          <label for="email" class="block text-sm text-gray-700 indent-1"
+            >Email</label
+          >
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            placeholder="your@email.com"
+            class="mt-1 block w-full px-3 py-2 border-solid border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:border-blue-500 sm:text-sm"
+          />
+        </div>
+        <div>
+          <label for="password" class="block text-sm text-gray-700 indent-1"
+            >Password</label
+          >
+          <input
+            type="password"
+            id="password"
+            name="password"
+            required
+            placeholder="your password"
+            class="mt-1 block w-full px-3 py-2 border-solid border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm"
+          />
+        </div>
+      </form>
+
+      <div class="flex items-center justify-between mt-4">
+        <label for="checkbox" class="flex items-center">
+          <input
+            type="checkbox"
+            id="checkbox"
+            class="h-4 w-4 text-blue-600 border-gray-300"
+          />
+          <span class="ml-2 mr-2 text-sm text-gray-700">Auto Login</span>
+        </label>
+        <a href="forgotPW.html" class="text-sm text-blue-600 hover:underline"
+          >Find Password</a
+        >
+      </div>
+
+      <div id="error-message" class="hidden text-red-500 text-sm text-center mt-2">
+        Server Error
+      </div>
+
+      <button
+        id="login-btn"
+        type="button"
+        class="w-full bg-blue-600 text-white px-4 py-2 rounded-lg shadow-md hover:bg-blue-700 hover:outline-none focus:ring-2 focus:ring-blue-500 mt-8 focus:ring-offset-2"
+      >
+        Log in
+      </button>
+
+      <p class="mt-6 text-sm text-center text-gray-600">
+        Don’t have an account?
+        <a href="join.html" class="text-blue-600 hover:underline ml-2"
+          >Sign up</a
+        >
+      </p>
+    </div>
+  </body>
+</html>
