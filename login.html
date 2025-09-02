@@ -11,12 +11,17 @@
     <link rel="stylesheet" href="css/font.css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+    <script
+      src="https://t1.kakaocdn.net/kakao_js_sdk/v1/kakao.min.js"
+      crossorigin="anonymous"
+    ></script>
     <script type="module" src="js/login.js" defer></script>
+    <script src="js/firebase/kakao-init.js" defer></script>
   </head>
   <body class="bg-gray-50 flex items-center justify-center h-screen">
     <div class="bg-white shadow-lg rounded-lg sm:w-96 w-11/12 p-6">
       <h2 class="text-3xl font-bold text-gray-800 text-center mb-6">LOG IN</h2>
-      <div class="space-y-4">
+      <div class="space-y-4 text-center">
         <button
           id="google-login-btn"
           class="w-full flex items-center justify-center bg-red-500 text-white py-2 shadow-md rounded-lg hover:bg-red-600"
@@ -30,6 +35,9 @@
         >
           <i class="fa-brands fa-github mr-3"></i>
           Sign in with GitHub
+        </button>
+        <button id="kakao-login-btn" class="focus:outline-none">
+          <img src="img/kakao_login_medium_wide.png" alt="카카오톡 로그인" />
         </button>
       </div>
 
@@ -85,7 +93,10 @@
         >
       </div>
 
-      <div id="error-message" class="hidden text-red-500 text-sm text-center mt-2">
+      <div
+        id="error-message"
+        class="hidden text-red-500 text-sm text-center mt-2"
+      >
         Server Error
       </div>
 
