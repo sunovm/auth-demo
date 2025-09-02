@@ -8,8 +8,8 @@ if (code) {
     body: new URLSearchParams({
       grant_type: "authorization_code",
       client_id: "c4e08810465b702e2e136cc2d79000b9",
-    //   redirect_uri: "https://sunovm.github.io/auth-demo/kakao-callback.html",
-      redirect_uri: "http://127.0.0.1:5500/kakao-callback.html",
+      redirect_uri: "https://sunovm.github.io/auth-demo/kakao-callback.html",
+    //   redirect_uri: "http://127.0.0.1:5500/kakao-callback.html",
       code: code,
     }),
   })
